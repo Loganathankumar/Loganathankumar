@@ -1,6 +1,6 @@
 # Senior Data Engineer based in India
 
-Hi 👋 I’m Loganathan, an Azure Data Engineer with 5.9+ years of experience turning raw data into reliable, scalable, and business-ready insights.
+Hi 👋 I’m Loganathan, an Azure Data Engineer with 6.10+ years of experience turning raw data into reliable, scalable, and business-ready insights.
 
 **[LinkedIn](https://www.linkedin.com/in/loganathan-c-5396b8189/) | [Medium-Blogs](https://medium.com/@loganathankumar444) | [Overall Certifications](https://credentials.databricks.com/profile/loganathanc789359/wallet)**
 
@@ -86,6 +86,11 @@ Enthusiastic and highly accomplished Data Engineer with 5.10 years of experience
 - **OCR + Text Detection - [Link](https://www.credential.net/a9e65349-2cf9-4771-878b-eafd68975d26#acc.MHQzpdDI)**
 - **SQL (Basic) Certificate - [Link](https://www.hackerrank.com/certificates/2bd7320058d2)**
 - **SQL (Intermediate) Certificate - [Link](https://www.hackerrank.com/certificates/83263976df4f)**
+- **Microsoft Fabric: Databases -​ Skilled - [Link](https://www.credly.com/badges/c90f60b5-01f3-483b-b9b2-661e5466a430/linked_in_profile)**
+- **Accelerate Development with Antigravity - [Link](https://www.credly.com/badges/d7db9e1b-272f-4521-bf2a-1afefdb64ac5/linked_in_profile)**
+- **Deploy an Agent with Agent Development Kit (ADK) - [Link](https://www.credly.com/badges/3045e18a-b0fe-4ce0-881f-027135c91d12/linked_in_profile)**
+- **Evaluate and Improve Agent Development Kit Agents - [Link](https://www.credly.com/badges/a7eb000b-0453-496d-90c5-c612eaf94bf3/linked_in_profile)**
+- **Certified partner specialist Gemini Agent development - [Link](https://www.credly.com/badges/f1895c5f-feef-4c0e-bd11-45a1a4214803/linked_in_profile)**
 
 ##
 ## My Blogs
